@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "Proprietary" }
 requires-python = ">=3.10"
 dependencies = [
-  "configargparse==1.10.1",
+  "configargparse==1.10.2",
   "requests==2.34.2",
   "types-requests==2.33.0.20261030",
   "urllib3==2.8.0",
@@ -35,7 +35,7 @@ fuzz = [
 dev = [
   "pytest==9.2.0",
   "pytest-cov==7.1.0",
-  "hypothesis==6.170.15",
+  "hypothesis==6.170.17",
   "atheris==3.1.0",
   "isort==9.0.2",
   "black==26.10.1",
