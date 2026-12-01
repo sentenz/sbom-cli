@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.7](https://github.com/sentenz/sbom-cli/compare/v1.0.6...v1.0.7) (2026-12-01)
+
+### Bug Fixes
+
+* **deps:** update container images ([#36](https://github.com/sentenz/sbom-cli/issues/36)) ([b3e7a4e](https://github.com/sentenz/sbom-cli/commit/b3e7a4eaafa89f2bbafc1eda74a5c207e2f7fb0c))
+
 ## [1.0.6](https://github.com/sentenz/sbom-cli/compare/v1.0.5...v1.0.6) (2026-11-23)
 
 ### Bug Fixes
