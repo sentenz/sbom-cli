@@ -26,7 +26,7 @@ jobs:
           persist-credentials: false
 
       - name: Build and upload documentation
-        uses: sentenz/actions/zensical@a4341e2c5156d5414aa4e6b336fe670a117bfc40 # 1.8.1
+        uses: sentenz/actions/zensical@8e2d77bd7bd0c72d8a87d770b7eb8135e29d3c17 # 1.8.2
         with:
           flavor: gfm
           site-directory: public
