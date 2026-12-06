@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "Proprietary" }
 requires-python = ">=3.10"
 dependencies = [
-  "configargparse==1.10.1",
+  "configargparse==1.10.2",
   "requests==2.34.2",
   "types-requests==2.33.0.20261030",
   "urllib3==2.8.0",
@@ -25,7 +25,7 @@ sbom = "sbom.cli:main"
 
 [project.optional-dependencies]
 docs = [
-  "zensical==0.1.3",
+  "zensical==0.1.5",
   "mkdocstrings[python]==1.0.8",
   "mkdocstrings-python==2.0.11",
 ]
@@ -35,7 +35,7 @@ fuzz = [
 dev = [
   "pytest==9.2.0",
   "pytest-cov==7.1.0",
-  "hypothesis==6.170.15",
+  "hypothesis==6.170.27",
   "atheris==3.1.0",
   "isort==9.0.2",
   "black==26.10.1",
