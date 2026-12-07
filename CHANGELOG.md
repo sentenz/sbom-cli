@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.8](https://github.com/sentenz/sbom-cli/compare/v1.0.7...v1.0.8) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** update python:3-bookworm docker digest to 21e1f40 ([#40](https://github.com/sentenz/sbom-cli/issues/40)) ([04228cb](https://github.com/sentenz/sbom-cli/commit/04228cbbf273ade7545f722e9362d75c3d7d89af))
+
 ## [1.0.7](https://github.com/sentenz/sbom-cli/compare/v1.0.6...v1.0.7) (2026-12-01)
 
 ### Bug Fixes
