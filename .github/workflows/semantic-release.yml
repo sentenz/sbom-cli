@@ -27,7 +27,7 @@ jobs:
           persist-credentials: false
 
       - name: Run Semantic Release
-        uses: sentenz/actions/semantic-release@8e2d77bd7bd0c72d8a87d770b7eb8135e29d3c17 # 1.8.2
+        uses: sentenz/actions/semantic-release@5635c2cfa0b3fc472fea74ad835ed99cba180872 # 1.8.4
         with:
           github-token: ${{ secrets.RELEASE_TOKEN }}
           semantic-version: "25.0.3"
