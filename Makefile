@@ -113,7 +113,7 @@ sbom-cli-delete:
 
 # ─── Documentation ───────────────────────────────────────────────────────────────────────────────
 
-DOCS_ZENSICAL_IMAGE ?= docker.io/zensical/zensical:0.1.5@sha256:2ec032ceac1c9e888bae1bee2415150a41c747919d5a6840a741c6adcdce66b9
+DOCS_ZENSICAL_IMAGE ?= docker.io/zensical/zensical:0.1.6@sha256:5cbe3581f57808251c178b4ec5176f73a4c4189d485b2579d25126a31ea91f9d
 DOCS_ZENSICAL_RUN = docker run --rm --user "$$(id -u):$$(id -g)" --volume "$(CURDIR):/docs" --workdir /docs --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --entrypoint /bin/sh
 DOCS_ZENSICAL_PORT ?= 8000
 
