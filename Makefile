@@ -113,7 +113,7 @@ sbom-cli-delete:
 
 # ─── Documentation ───────────────────────────────────────────────────────────────────────────────
 
-DOCS_ZENSICAL_IMAGE ?= docker.io/zensical/zensical:0.1.6@sha256:5cbe3581f57808251c178b4ec5176f73a4c4189d485b2579d25126a31ea91f9d
+DOCS_ZENSICAL_IMAGE ?= docker.io/zensical/zensical:0.1.7@sha256:15a49523da2c9c2b306f7aa757ce97dbfab7b7aede0fc157e322a2013c01f75c
 DOCS_ZENSICAL_RUN = docker run --rm --user "$$(id -u):$$(id -g)" --volume "$(CURDIR):/docs" --workdir /docs --env HOME=/tmp --env PYTHONDONTWRITEBYTECODE=1 --entrypoint /bin/sh
 DOCS_ZENSICAL_PORT ?= 8000
 
@@ -730,7 +730,7 @@ sast-gitleaks-staged:
 	docker run --rm -v "${PWD}:/workspace" -w /workspace "$(SAST_IMAGE_GITLEAKS)" protect --redact --staged --source /workspace --report-format json --report-path logs/sast/gitleaks-protect.json 2>&1
 .PHONY: sast-gitleaks-staged
 
-SAST_IMAGE_TRUFFLEHOG ?= trufflesecurity/trufflehog:3.100.1@sha256:9c7a8325d43a4af2960d3f21d61a08981d8a1bf0542e007efa2e47097e386452
+SAST_IMAGE_TRUFFLEHOG ?= trufflesecurity/trufflehog:3.100.2@sha256:95a65156437eb1a8c5504806f2cea2052a2d0ca08d105a44eae22017fe979332
 
 ## Scan local filesystem for leaked secrets using TruffleHog and generate a report
 sast-trufflehog-fs:
