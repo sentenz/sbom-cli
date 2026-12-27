@@ -2,7 +2,7 @@
 # Local builds use the GFM renderer pins from the reusable Zensical action.
 # Mkdocstrings dependencies also support the project's API-aware renderer.
 mkdocstrings[python]==1.0.8
-mkdocstrings-python==2.0.11
+mkdocstrings-python==2.0.12
 comrak==0.0.16
 html5lib==1.1
 -e .
